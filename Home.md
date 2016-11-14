@@ -9,4 +9,5 @@ Adding Identity To An Empty Mvc Project, steps:
    * Social login set up. How to configure it?
 
 2.1. Connection string;
+
 2.2. owin:AppStartup;
