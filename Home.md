@@ -7,6 +7,7 @@ Adding Identity To An Empty Mvc Project, steps:
    * How to get the right versions for these libraries?
    * Is it possible to drop OWIN support (will it work in that case)?
    * Social login set up. How to configure it?
-2.1. Connection string;
 
-2.2. owin:AppStartup;
+2. Config:
+   * Connection string;
+   * owin:AppStartup;
