@@ -9,6 +9,6 @@ Adding Identity To An Empty Mvc Project, steps:
    * Social login set up. How to configure it?
    * Should I add the Visual Studio 2015 .vs folder to source control? No.
 
-2. Config:
+2. Update web.config:
    * Connection string;
    * owin:AppStartup;
