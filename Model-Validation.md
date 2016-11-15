@@ -9,3 +9,6 @@
         [Required]
         public string Password { get; set; }
     }
+
+ * ModeState.isValid
+ * ModelState.AddModelError("non-unique-key", "error-message")
