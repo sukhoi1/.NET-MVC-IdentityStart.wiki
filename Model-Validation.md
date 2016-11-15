@@ -12,3 +12,4 @@
 
  * ModeState.isValid
  * ModelState.AddModelError("non-unique-key", "error-message")
+ * @Html.ValidationSummary(excludePropertErrors: false)
