@@ -15,3 +15,7 @@ Adding Identity To An Empty Mvc Project, steps:
 2. Update web.config:
    * connection string;
    * owin:AppStartup;
+
+...
+
+
