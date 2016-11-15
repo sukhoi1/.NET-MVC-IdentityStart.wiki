@@ -10,5 +10,5 @@ Adding Identity To An Empty Mvc Project, steps:
    * Should I add the Visual Studio 2015 .vs folder to source control? No.
 
 2. Update web.config:
-   * Connection string;
+   * connection string;
    * owin:AppStartup;
