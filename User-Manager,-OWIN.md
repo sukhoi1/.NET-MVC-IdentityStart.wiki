@@ -10,3 +10,6 @@
             get { return HttpContext.GetOwinContext().GetUserManager<AppUserManager>(); }
         }
     }
+
+ * GetOwinContext - extension method;
+ * GetUserManager<T> - extension method;
