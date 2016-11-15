@@ -4,6 +4,7 @@ Adding Identity To An Empty Mvc Project, steps:
    * Install-Package Microsoft.AspNet.Identity.EntityFramework -Version 2.0.0.0
    * Install-Package Microsoft.AspNet.Identity.OWIN -Version 2.0.0.0
    * Install-Package Microsoft.Owin.Host.SystemWeb -Version 2.1.0.0
+   * Update-Package Microsoft.AspNet.Identity.OWIN -Reinstall
    * (+) Install-Package EntityFramework -Version 6.0.0.0
    * (+) Install-Package Microsoft.AspNet.Identity.Core -Version 1.0.0.0
    * How to get the right versions for these libraries?
